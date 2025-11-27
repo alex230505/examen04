@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explora Mundo - Agencia de Viajes</title>
+    <link rel="stylesheet" href="estilos.css">
+    <!-- Fuente externa de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="contenedor-grid">
+        <header class="encabezado">
+            <h1 class="titulo-animado">Explora Mundo</h1>
+            <p>Tu aventura comienza aquí</p>
+        </header>
+
+        <main class="contenido-principal">
+            <!-- Banner animado -->
+            <div class="contenedor-banner">
+                <div class="banner-slide activo">
+                    <img src="imagenes/playa.jpg" alt="Playa paradisíaca">
+                </div>
+                <div class="banner-slide">
+                    <img src="imagenes/montañas.jpg" alt="Montañas">
+                </div>
+                <div class="banner-slide">
+                    <img src="imagenes/ciudad.jpg" alt="Ciudad europea">
+                </div>
+            </div>
+
+            <!-- 3 Columnas -->
+            <section class="tres-columnas">
+                <div class="columna">
+                    <img src="imagenes/destino.jpg" alt="Destino 1">
+                    <h3>Destinos</h3>
+                    <p>Disfruta de los destinos más maravillosos del todo el mundo.</p>
+                </div>
+                
+                <div class="columna">
+                    <h3>Experiencias</h3>
+                    <p>Conoce los mejores lugares para que conozcas en estas vacaciones, conoce las maravillas del mundo </p>
+                    <ul>
+                        <li>✈️ Europa te espera</li>
+                        <li>🏝️ as buenas playas</li>
+                        <li>🗻 Conoce los mejores paisajes del mundo</li>
+                    </ul>
+                </div>
+                
+                <div class="columna">
+                    <h3>Cotiza tu Viaje</h3>
+                    <form class="formulario-viaje">
+                        <input type="text" placeholder="Nombre completo" required>
+                        <input type="email" placeholder="Correo electrónico" required>
+                        <select>
+                            <option>Tipo de viaje</option>
+                            <option>Playa</option>
+                            <option>Montaña</option>
+                            <option>Ciudad</option>
+                        </select>
+                        <button type="submit">Solicitar Cotización</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="pie-pagina">
+    <div class="contenido-pie">
+        <p> Av. Viajes 123, Ciudad Turística</p>
+        <div class="enlaces-sociales">
+            <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
+            <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="#"><i class="fa-solid fa-x"></i> Twitter</a>
+        </div>
+    </div>
+</footer>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>
